@@ -4,41 +4,20 @@
 
 ### Software Developer — .NET / ASP.NET Core / Angular / Blazor
 
-![Profile Views](https://img.shields.io/badge/status-actively--building-black?style=for-the-badge&labelColor=000000&color=ffffff)
-
 </div>
+
+---
+
+> ## ⚠️ New Account
+> **This GitHub account is newly created and currently has no activity.**
+> My prior work, contributions, and practice repositories exist on **other accounts**.
+> This profile marks a fresh, consolidated start going forward — activity here will build up over time.
 
 ---
 
 ### About
 
 Full-stack developer focused on .NET and enterprise web applications — APIs, authentication, data modeling, Blazor UI, and SQL Server. Solid foundation in clean architecture, OOP, and production-oriented backend development.
-
-> **Note:** This is a newly created GitHub account. Prior work and practice repositories exist on other accounts — this profile marks a fresh, consolidated start going forward.
-
----
-
-### Experience
-
-**Software Developer — GreenEra** `Jan 2026 – Jun 2026`
-Contributed to a commercial multi-tenant school management SaaS platform covering academic records, grading, CRM workflows, employee/user administration, and inventory.
-
-- Designed role-based multi-portal access and tenant-aware functionality
-- Built CRM, grading, academic records, inventory, and employee administration modules
-- Worked across data modeling, REST API design, and frontend integration
-
----
-
-### Projects
-
-**ReDressly** — Secondhand Fashion Marketplace (MENA)
-Marketplace MVP with product discovery, seller listings, category filtering, wishlist, notifications, and a scalable REST API. Recognized at YallaLoubnan and presented to MITAI.
-
-**CyberSafe Kids** — Online Safety Education Platform
-Interactive platform teaching children digital privacy, cyberbullying awareness, and responsible internet use. 1st place, Spot Cast Platform competition.
-
-**Driving License Management System**
-Desktop application managing applications, test stages, issuance, detention, and release tracking.
 
 ---
 
@@ -64,17 +43,10 @@ Desktop application managing applications, test stages, issuance, detention, and
 
 ---
 
-### Education
-
-- B.S. Computer Science — Jinan University, Tripoli, Lebanon *(Dec 2025)*
-- Diploma, Administrative IT — Institut Technique Orthodox, Halba, Lebanon
-
----
-
 <div align="center">
 
 **Languages:** Arabic (Native) · English (Fluent)
 
-📫 [LinkedIn](linkedin.com/in/baker-el-ejel) · bakerelejel@gmail.com
+📫 [LinkedIn](#) · bakerelejel@gmail.com
 
 </div>
