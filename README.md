@@ -47,6 +47,6 @@ Full-stack developer focused on .NET and enterprise web applications — APIs, a
 
 **Languages:** Arabic (Native) · English (Fluent)
 
-📫 [LinkedIn](#) · bakerelejel@gmail.com
+📫 [LinkedIn](linkedin.com/in/baker-el-ejel) · bakerelejel@gmail.com
 
 </div>
